@@ -119,25 +119,5 @@ El hasheo de contraseñas es fundamental para la seguridad porque:
 - **Dependencias actualizadas**: Versiones sin vulnerabilidades conocidas
 - **Validación de entrada**: Verificación de datos JSON requeridos
 
-## Capturas de Pantalla
-- Registro exitoso:
-
-![Registro](templates/screenshots/newuser.PNG)
-
-- Login y ver tareas, sin tareas aún:
-
-![Registro](templates/screenshots/loginsintareas.PNG)
-
-- Carga de tarea exitosa: 
-
-![Carga Tarea](templates/screenshots/newtask.PNG)
-
-![Carga Tarea](templates/screenshots/othertask.PNG)
-
-- Página /tareas mostrando la lista de tareas:
-
-![Tareas](templates/screenshots/vertareas.PNG)
-
-
 ## Licencia
 [MIT](https://choosealicense.com/licenses/mit/)
