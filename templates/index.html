@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PFO2 - Sistema de Tareas</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; text-align: center; }
+        .form-section { margin: 30px 0; padding: 20px; border: 1px solid #ddd; border-radius: 5px; }
+        .form-section h3 { margin-top: 0; color: #555; }
+        .links { text-align: center; margin: 20px 0; }
+        .links a { margin: 0 10px; color: #007bff; text-decoration: none; padding: 10px 20px; background: #f8f9fa; border-radius: 5px; }
+        .links a:hover { background: #e9ecef; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Gestión de Tareas - PFO2</h1>
+        
+        <div class="links">
+            <a href="/">Inicio</a>
+            <a href="/registro-form">Registro</a>
+            <a href="/login-form">Login</a>
+            <a href="/tareas">Tareas</a>
+        </div>
+
+        <div class="form-section">
+            <h3>Bienvenido al Sistema</h3>
+            <p>Este es un sistema de gestión de tareas desarrollado con Flask y SQLite.</p>
+            <p><strong>Funcionalidades:</strong></p>
+            <ul>
+                <li>Registro de usuarios con contraseñas hasheadas</li>
+                <li>Inicio de sesión seguro</li>
+                <li>Gestión de tareas</li>
+            </ul>
+            <p>Usa los enlaces de arriba para navegar o prueba los endpoints directamente.</p>
+        </div>
+
+        <div class="form-section">
+            <h3>Endpoints API Disponibles</h3>
+            <ul>
+                <li><strong>POST /registro</strong> - Registrar nuevo usuario</li>
+                <li><strong>POST /login</strong> - Iniciar sesión</li>
+                <li><strong>GET /tareas</strong> - Ver página de tareas</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
